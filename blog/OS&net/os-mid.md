@@ -1,7 +1,7 @@
 ---
 title: OS期中突击！
 date: 2026-11-24
-category: Ch1~3
+category: 死锁之前（不含死锁）
 description: 四小时速通半学期OS。
 tags: []
 ---
